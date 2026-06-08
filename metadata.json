@@ -1,0 +1,6 @@
+{
+  "name": "Slime Maze",
+  "description": "An interactive action game where you control a gelatinous slime with gestures, rip arms off shooting enemies, and throw them away in a maze.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
